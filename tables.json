@@ -1,0 +1,56 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 1539,
+    "fields": [
+      "segment",
+      "currency",
+      "quarter",
+      "days",
+      "dubai_index",
+      "local_per_aed",
+      "fixed_1m_local",
+      "local_index",
+      "aed_yoy_pct",
+      "fx_yoy_pct",
+      "local_yoy_pct",
+      "median_yoy_pct",
+      "last_yoy_pct"
+    ]
+  },
+  {
+    "name": "directions",
+    "path": "directions.csv",
+    "rows": 57,
+    "fields": [
+      "segment",
+      "currency",
+      "comparisons",
+      "opposite",
+      "opposite_all",
+      "annual_windows",
+      "annual_opposite",
+      "annual_opposite_all"
+    ]
+  },
+  {
+    "name": "intervals",
+    "path": "intervals.csv",
+    "rows": 20007,
+    "fields": [
+      "segment",
+      "currency",
+      "start",
+      "end",
+      "aed_pct",
+      "fx_pct",
+      "interaction_pp",
+      "local_pct",
+      "median_pct",
+      "last_pct",
+      "opposite",
+      "opposite_all"
+    ]
+  }
+]

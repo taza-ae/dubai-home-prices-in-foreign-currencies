@@ -1,0 +1,68 @@
+{
+  "id": "dubai-home-prices-in-foreign-currencies",
+  "title": "Dubai home prices in 19 currencies",
+  "edition": "1.0.0",
+  "coverage": "Q1 2020 – Q3 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies",
+  "credit": "Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/releases/tag/v1.0.0",
+  "provider": "DDSE · ECB statistics · CBUAE",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/NOTICE.md",
+  "summary": "Dubai’s residential price index rose 0.31% in dirhams in the year to Q3 2026. The same index rose 9.80% in Indian rupees and fell 7.07% in Australian dollars.",
+  "context": "Five currencies showed a decline while the AED index rose. All five still showed declines using median and final published exchange rates.",
+  "limitations": "Nominal index comparisons exclude bank spreads, transaction costs, rent and financing. The selected currencies do not identify buyer nationalities. Exchange rates are quarterly reference values.",
+  "method": "Multiply each DDSE index by the quarterly mean of daily currency units per dirham. Compare the same quarters using medians and last published exchange rates. The US dollar uses the midpoint assumption of 3.6725 AED per USD.",
+  "summary_ar": "ارتفع مؤشر الأسعار السكنية في دبي بنسبة ٠٫٣١٪ بالدرهم خلال سنة، وارتفع بنسبة ٩٫٨٠٪ بالروبية الهندية وانخفض بنسبة ٧٫٠٧٪ بالدولار الأسترالي.",
+  "rows": 1539,
+  "csv": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/data.csv",
+  "json": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/records.json",
+  "schema": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/datapackage.json",
+  "chart": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/chart.png",
+  "svg": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/embed.html",
+  "html": "<iframe title=\"Dubai home prices in 19 currencies\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/METHOD.md",
+  "headline": "Dubai’s residential price index rose 0.31% in dirhams in the year to Q3 2026. The same index rose 9.80% in Indian rupees and fell 7.07% in Australian dollars.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "directions",
+      "path": "directions.csv",
+      "rows": 57,
+      "fields": [
+        "segment",
+        "currency",
+        "comparisons",
+        "opposite",
+        "opposite_all",
+        "annual_windows",
+        "annual_opposite",
+        "annual_opposite_all"
+      ]
+    },
+    {
+      "name": "intervals",
+      "path": "intervals.csv",
+      "rows": 20007,
+      "fields": [
+        "segment",
+        "currency",
+        "start",
+        "end",
+        "aed_pct",
+        "fx_pct",
+        "interaction_pp",
+        "local_pct",
+        "median_pct",
+        "last_pct",
+        "opposite",
+        "opposite_all"
+      ]
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies"
+}

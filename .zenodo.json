@@ -1,0 +1,32 @@
+{
+  "title": "Dubai home prices in 19 currencies",
+  "description": "<p><strong>Dubai’s residential price index rose 0.31% in dirhams in the year to Q3 2026. The same index rose 9.80% in Indian rupees and fell 7.07% in Australian dollars.</strong></p><p>Five currencies showed a decline while the AED index rose. All five still showed declines using median and final published exchange rates.</p><p>Q1 2020 – Q3 2026. Multiply each DDSE index by the quarterly mean of daily currency units per dirham. Compare the same quarters using medians and last published exchange rates. The US dollar uses the midpoint assumption of 3.6725 AED per USD.</p><p>Nominal index comparisons exclude bank spreads, transaction costs, rent and financing. The selected currencies do not identify buyer nationalities. Exchange rates are quarterly reference values.</p><p>1,539 rows, 2 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies\">Research and sources</a></p><p>ارتفع مؤشر الأسعار السكنية في دبي بنسبة ٠٫٣١٪ بالدرهم خلال سنة، وارتفع بنسبة ٩٫٨٠٪ بالروبية الهندية وانخفض بنسبة ٧٫٠٧٪ بالدولار الأسترالي.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from DDSE · ECB statistics · CBUAE. MIT for code, Dubai Open Data Licence for derived tables. See <a href=\"https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "property prices",
+    "exchange rates",
+    "housing",
+    "AED",
+    "foreign currency"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 732" width="1260" height="732" role="img"><title>How much does the conversion date matter?</title><desc>Annual Dubai home price changes in Q3 2026 (%) using three exchange rate conventions</desc><rect width="100%" height="100%" fill="white"/>
+<text x="52" y="67" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="40">How much does the conversion date matter?</text>
+<text x="52" y="112" fill="#506478" text-anchor="start" font-weight="400" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">Annual Dubai home price changes in Q3 2026 (%) using three exchange rate conventions</text>
+<text x="55" y="189" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="23">Currency</text>
+<text x="485" y="189" fill="#10284c" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="22">Mean of days</text>
+<text x="835" y="189" fill="#10284c" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="22">Median day rate</text>
+<text x="1185" y="189" fill="#10284c" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="22">Final published rate</text>
+<path d="M52,204 L1200,204" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="238" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">SGD</text>
+<text x="485" y="238" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+0.03</text>
+<text x="835" y="238" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-0.09</text>
+<text x="1185" y="238" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-0.68</text>
+<path d="M52,260 L1200,260" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="294" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">GBP</text>
+<text x="485" y="294" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+0.63</text>
+<text x="835" y="294" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+0.53</text>
+<text x="1185" y="294" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+1.49</text>
+<path d="M52,316 L1200,316" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="350" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">EUR</text>
+<text x="485" y="350" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+1.84</text>
+<text x="835" y="350" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+1.93</text>
+<text x="1185" y="350" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+3.71</text>
+<path d="M52,372 L1200,372" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="406" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">INR</text>
+<text x="485" y="406" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+9.80</text>
+<text x="835" y="406" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+9.45</text>
+<text x="1185" y="406" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+8.26</text>
+<path d="M52,428 L1200,428" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="462" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">AUD</text>
+<text x="485" y="462" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-7.07</text>
+<text x="835" y="462" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-7.13</text>
+<text x="1185" y="462" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-4.83</text>
+<path d="M52,484 L1200,484" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="518" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">JPY</text>
+<text x="485" y="518" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+8.32</text>
+<text x="835" y="518" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+8.17</text>
+<text x="1185" y="518" fill="#02776e" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">+6.41</text>
+<path d="M52,540 L1200,540" stroke="#d4e3e6" stroke-width="1"/>
+<text x="55" y="574" fill="#10284c" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="24">ZAR</text>
+<text x="485" y="574" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-7.46</text>
+<text x="835" y="574" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-7.49</text>
+<text x="1185" y="574" fill="#b24115" text-anchor="end" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="26">-4.82</text>
+<text x="52" y="646" fill="#506478" text-anchor="start" font-weight="400" font-family="Helvetica Neue,Arial,sans-serif" font-size="20">The Dubai index is held fixed. Singapore dollars change sign with the rate convention.</text>
+<path d="M52,667 L1200,667" stroke="#c4d4d8" stroke-width="1"/>
+<text x="52" y="704" fill="#02776e" text-anchor="start" font-weight="700" font-family="Helvetica Neue,Arial,sans-serif" font-size="19">Taza   /   taza.ae     •     Dubai Data and Statistics Establishment, ECB statistics and CBUAE</text>
+</svg>

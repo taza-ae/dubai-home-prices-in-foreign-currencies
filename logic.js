@@ -1,0 +1,4 @@
+const group=data.filter(x=>x.segment===v.s&&x.currency===v.c), a=group.find(x=>x.quarter===v.a),b=group.find(x=>x.quarter===v.b),p=b.dubai_index/a.dubai_index,g=b.local_per_aed/a.local_per_aed
+view([['Dubai index · AED',pct((p-1)*100)],['Fixed amount in '+v.c,pct((g-1)*100)],['Combined · '+v.c,pct((g*p-1)*100)]],
+'For AED '+f(v.amount)+' at the start, the exchange-only comparison keeps that amount fixed. The indexed comparison moves it with the '+v.s.toLowerCase()+' series. Dates run from '+v.a+' to '+v.b+' in the order selected. Figures exclude transaction costs.',
+['Quarter','Fixed · '+v.c,'Indexed · '+v.c],group.filter(r=>r.quarter>=(v.a<v.b?v.a:v.b)&&r.quarter<=(v.a>v.b?v.a:v.b)).map(r=>[r.quarter,f(v.amount*r.local_per_aed),f(v.amount*r.local_per_aed*r.dubai_index/a.dubai_index)]),v.b)
