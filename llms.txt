@@ -13,7 +13,7 @@ Nominal index comparisons exclude bank spreads, transaction costs, rent and fina
 ارتفع مؤشر الأسعار السكنية في دبي بنسبة ٠٫٣١٪ بالدرهم خلال سنة، وارتفع بنسبة ٩٫٨٠٪ بالروبية الهندية وانخفض بنسبة ٧٫٠٧٪ بالدولار الأسترالي.
 
 ## Citation
-Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://doi.org/10.5281/zenodo.25669637
 - [Full study](https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies)
 - [Method](https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/blob/main/NOTICE.md)

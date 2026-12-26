@@ -4,6 +4,6 @@ Dubai Data and Statistics Establishment, using Dubai Land Department data. [Duba
 
 [Taza](https://taza.ae/) makes its own text, charts and accompanying artwork available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the creators and mark changes. Trademark rights are reserved. The [MIT licence](LICENSE) covers the code. The upstream material retains its original terms. No endorsement is implied.
 
-> Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://doi.org/10.5281/zenodo.25669637
 
 See the [method and source notes](METHOD.md) before combining tables.

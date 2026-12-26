@@ -2,7 +2,7 @@
 
 # Dubai home prices in 19 currencies
 
-**Q1 2020 – Q3 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669637.svg)](https://doi.org/10.5281/zenodo.25669637) &nbsp; **Q1 2020 – Q3 2026** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -121,7 +121,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="Dubai home prices in 19 currencies" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://github.com/taza-ae/dubai-home-prices-in-foreign-currencies/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Dubai home prices in 19 currencies” v1.0.0. Data from DDSE · ECB statistics · CBUAE. https://doi.org/10.5281/zenodo.25669637
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
