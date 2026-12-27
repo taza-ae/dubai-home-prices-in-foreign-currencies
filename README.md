@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-prices-in-foreign-currencies&utm_content=cover"><img src="cover.jpg" alt="Dubai’s residential price index rose 0.31% in dirhams in the year to Q3 2026. The same index rose 9.80% in Indian rupees and fell 7.07% in Australian dollars." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-home-prices-in-foreign-currencies/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-prices-in-foreign-currencies&utm_content=cover"><img src="cover.jpg" alt="Dubai’s residential price index rose 0.31% in dirhams in the year to Q3 2026. The same index rose 9.80% in Indian rupees and fell 7.07% in Australian dollars." width="100%"></a></p>
 
 # Dubai home prices in 19 currencies
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669637.svg)](https://doi.org/10.5281/zenodo.25669637) &nbsp; **Q1 2020 – Q3 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669637.svg)](https://doi.org/10.5281/zenodo.25669637) &nbsp; **Q1 2020 – Q3 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-home-prices-in-foreign-currencies/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-home-prices-in-foreign-currencies/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-home-prices-in-foreign-currencies) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
